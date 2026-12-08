@@ -1,8 +1,8 @@
 {
   "status": "author_release_verified",
-  "sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
-  "author_release_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v1.0.0",
-  "artifact_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/download/v1.0.0/policy.onnx",
+  "sha256": "f86312a53671767a1340f90f06adb4fab2dd98eb4f3dd4c4bc28a8b2fef22e80",
+  "author_release_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v2.0.0",
+  "artifact_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/download/v2.0.0/policy.onnx",
   "original_filename": "policy.onnx",
-  "verification_scope": "Exported directly from author Pure SuperMimic Stage 2 unified checkpoint (it 9000, 1x RTX 4090, 1.904 GPU-h, Zero PPO) with verified FP32 PyTorch-to-ONNX parity (max_abs_error < 1e-5)."
+  "verification_scope": "Exported directly from author Pure SuperMimic Stage 3 MJWarp-native unified checkpoint (it 5650 in mujoco-warp 3.11.0, warm-started from Stage 2 Isaac Sim it 9000; 2.599 total GPU-h on 1x RTX 4090, Zero PPO) with verified FP32 PyTorch-to-ONNX parity (max_abs_error < 1e-5)."
 }

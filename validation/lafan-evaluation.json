@@ -3,8 +3,8 @@
   "protocol_id": "lafan-g1-29dof/mjwarp311/no-position-no-linear-velocity-v1",
   "protocol_sha256": "d573e641567550bddae48f987dfddbd44cff94cc8ff669613d91c6597d86bc32",
   "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
-  "checkpoint_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
-  "runtime_sha256": "04d8f0cef5660e5a1e60001e8141cec796ec3cb90c8423013c144655038c7b43",
+  "checkpoint_sha256": "f86312a53671767a1340f90f06adb4fab2dd98eb4f3dd4c4bc28a8b2fef22e80",
+  "runtime_sha256": "9302e6139b53e43ffccf68205c12e0f572c3e4b52e71034845c945f48200abdf",
   "engine": {
     "backend": "mjwarp",
     "precision": "torch.float32",
@@ -21,41 +21,41 @@
     "cuda_graph": true
   },
   "summary": {
-    "success_count": 28,
-    "completion": 0.8180308078437057,
+    "success_count": 40,
+    "completion": 1.0,
     "full": {
-      "mpkpe_world_m": 1.4687890766552758,
-      "mpkpe_xy_aligned_m": 0.09890655935178609,
-      "mpkpe_xy_yaw_aligned_m": 0.0892498365483956,
-      "joint_mae_rad": 0.15692065474783634,
-      "anchor_height_error_m": 0.05725347532801569,
-      "anchor_gravity_z_error": 0.07995555468659643
+      "mpkpe_world_m": 0.6644590911015803,
+      "mpkpe_xy_aligned_m": 0.03706317355507016,
+      "mpkpe_xy_yaw_aligned_m": 0.03580065124696373,
+      "joint_mae_rad": 0.1273987814161374,
+      "anchor_height_error_m": 0.012446386539257757,
+      "anchor_gravity_z_error": 0.011863500441392607
     },
     "prefix": {
-      "mpkpe_world_m": 0.8586353968615488,
-      "mpkpe_xy_aligned_m": 0.04326890559156238,
-      "mpkpe_xy_yaw_aligned_m": 0.041315330000762596,
-      "joint_mae_rad": 0.12517333818852197,
-      "anchor_height_error_m": 0.013831887668747257,
-      "anchor_gravity_z_error": 0.012685028108464485
+      "mpkpe_world_m": 0.6644590911015803,
+      "mpkpe_xy_aligned_m": 0.03706317355507016,
+      "mpkpe_xy_yaw_aligned_m": 0.03580065124696373,
+      "joint_mae_rad": 0.1273987814161374,
+      "anchor_height_error_m": 0.012446386539257757,
+      "anchor_gravity_z_error": 0.011863500441392607
     }
   },
   "timing": {
-    "rollout_s": 81.18279204098508,
+    "rollout_s": 80.32531531481072,
     "vector_steps": 13655,
     "parallel_envs": 40,
     "active_transitions": 441120,
-    "mean_vector_step_ms": 5.945279534308684,
-    "transitions_per_s": 5433.663820989316,
+    "mean_vector_step_ms": 5.882483728656955,
+    "transitions_per_s": 5491.668451859341,
     "scope": "policy, physics, scoring and slot refill; excludes setup and initial reset; includes traces when enabled"
   },
   "verification": {
     "verification": "independent_cpu_trace_recomputation_passed",
     "clips": 40,
     "verifier_sha256": "52e907acfd91465ea80c8e42bfc86e1f9449fd64dbf176e6e48502a970f00a6a",
-    "max_metric_abs_error": 1.5881133574868755e-08,
-    "result_sha256": "897ab9cbebc1362b87ca709cf12e4397f7e6a0166701cca5e6581de3fb7c266c",
+    "max_metric_abs_error": 4.326565189449738e-09,
+    "result_sha256": "e8d6098f403161bb0cbf2e2351e6db80e9d27c179409fcf3495044843151c62f",
     "scope": "Trace consistency only; a separate clean rerun is still required"
   },
-  "external_artifacts_release": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v1.0.0"
+  "external_artifacts_release": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v2.0.0"
 }

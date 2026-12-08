@@ -1,9 +1,9 @@
 {
   "status": "passed",
-  "source_checkpoint_sha256": "bedd535ea6faebdf840ec71838619e873027c0aeb1d8c7ce0cfb275176e19557",
-  "exported_onnx_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
-  "batch_size": 32,
-  "max_abs_error": 6.67572021484375e-06,
+  "source_checkpoint_sha256": "fcadafbdac589c29518a190920920fdff0b8a5b5c6405dc2dd5ad42b879bbbb6",
+  "exported_onnx_sha256": "f86312a53671767a1340f90f06adb4fab2dd98eb4f3dd4c4bc28a8b2fef22e80",
+  "batch_size": 16,
+  "max_abs_error": 6.988644599914551e-06,
   "ops": [
     "Concat",
     "Div",

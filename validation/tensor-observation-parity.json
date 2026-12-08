@@ -8,5 +8,5 @@
   ],
   "partial_reset_step": 11,
   "observation_max_abs_error": 0.0,
-  "network_max_abs_error": 3.5762786865234375e-06
+  "network_max_abs_error": 4.827976226806641e-06
 }

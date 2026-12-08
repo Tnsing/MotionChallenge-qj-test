@@ -1,15 +1,15 @@
 {
   "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
-  "checkpoint_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "checkpoint_sha256": "f86312a53671767a1340f90f06adb4fab2dd98eb4f3dd4c4bc28a8b2fef22e80",
   "status": "inference_verified",
   "reason": "Strict observations (relative_ori99, zero position / zero linear velocity), original PyTorch-to-ONNX parity, TensorGraph CPU/GPU parity, and 4096-environment batch checks passed.",
   "schema": "MotionChallenge/observation-admission-v1",
   "model": "qj-test",
   "evidence_sha256": {
-    "validation/native-parity.json": "83020efd21264167d9afd4073ccf42d25436ee97511b423b4e5e2a20ee82a13b",
-    "validation/tensor-observation-parity.json": "a35f3a50b6ff1a6842215490e98e9057c73f0f76870558628c97e33e84e1906f",
-    "validation/full-batch-parity.json": "eacce780e18ebbfbcbb2892aa025f3275d40a7af46905fe783489e9d20c11221",
-    "validation/mjwarp-network-parity.json": "34652ab9ec1078ed3cc4ded1c7c951438246f51054c7f35f88125b5e87b83f20"
+    "validation/native-parity.json": "1d5740799e58f0ca48a1dd09476a5afbf57938d1ba734ca0ae7bb7c43fbb63cb",
+    "validation/tensor-observation-parity.json": "32cea1240ce70c4147e7a813408efb8f7cecc2a3ae20f657991ce9d92ef48716",
+    "validation/full-batch-parity.json": "5f920997d3ad756aa6db85f4b6ed1f4d657da068f7b93c7e9d72124b4c2e745d",
+    "validation/mjwarp-network-parity.json": "ff9043d80accbaeb29b17d6ee9948e53ced426b9ffd57726638a2684e5bb9db3"
   },
   "production_source_sha256": {
     "adapter.py": "495740d8ffe40e0dc0e9279e8db26c61d702bf12977ce4bd14c01f0bd9fb988b",
