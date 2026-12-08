@@ -1,0 +1,23 @@
+{
+  "model": "qj-test",
+  "display_name": "QJ test",
+  "submitter": "QJ test (Tnsing)",
+  "submission_type": "Author submission",
+  "upstream": "https://github.com/Tnsing/MotionChallenge-qj-test",
+  "checkpoint_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "author_inference_review": "Numerical comparison against original PyTorch Policy: validation/native-parity.json",
+  "benchmark_physics": "Shared canonical G1 nominal physics and initialization (g1-29dof-mjwarp-v1.xml).",
+  "training_data_overlap": "Training data overlaps with LAFAN1-40 (single unified checkpoint trained on all 40 LAFAN1 G1 motions in Isaac Sim 5.1 for 1.904 GPU-hours on 1x RTX 4090, zero PPO, transferred zero-shot Sim2Sim to MuJoCo Warp). BONES-SEED was not trained or evaluated.",
+  "redistribution": "Checkpoint hosted as immutable GitHub Release asset outside Git history.",
+  "checkpoint_origin": {
+    "author_release_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v1.0.0",
+    "author_release_label": "Tnsing/MotionChallenge-qj-test v1.0.0",
+    "kind": "author_file",
+    "kind_label": "Author-released checkpoint",
+    "artifact_page_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v1.0.0",
+    "original_filename": "policy.onnx",
+    "download_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/download/v1.0.0/policy.onnx",
+    "sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d"
+  },
+  "native_validation": "validation/native-parity.json"
+}

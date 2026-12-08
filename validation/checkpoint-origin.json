@@ -1,0 +1,8 @@
+{
+  "status": "author_release_verified",
+  "sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "author_release_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/tag/v1.0.0",
+  "artifact_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/download/v1.0.0/policy.onnx",
+  "original_filename": "policy.onnx",
+  "verification_scope": "Exported directly from author Pure SuperMimic Stage 2 unified checkpoint (it 9000, 1x RTX 4090, 1.904 GPU-h, Zero PPO) with verified FP32 PyTorch-to-ONNX parity (max_abs_error < 1e-5)."
+}

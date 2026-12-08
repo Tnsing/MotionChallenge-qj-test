@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "batch": 4096,
+  "forward_batches": [
+    4096,
+    4096,
+    4096,
+    4096
+  ],
+  "steps": 4,
+  "partial_reset_slots": [
+    1,
+    4095
+  ],
+  "partial_reset_step": 2,
+  "independent_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    4095
+  ],
+  "max_pd_abs_error": 1.9073486328125e-06,
+  "act_ms": [
+    6.335001206025481,
+    5.157733103260398,
+    3.7337408866733313,
+    5.573761882260442
+  ]
+}

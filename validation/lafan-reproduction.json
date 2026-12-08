@@ -1,0 +1,52 @@
+{
+  "status": "pipeline_reproduction_passed",
+  "first_result_sha256": "87a9ff10556a873ce50172fa755d0e733aac8ef613fae82330ad21d256d3d778",
+  "second_result_sha256": "897ab9cbebc1362b87ca709cf12e4397f7e6a0166701cca5e6581de3fb7c266c",
+  "clips": 40,
+  "same_pipeline_identity": true,
+  "both_independently_trace_verified": true,
+  "summary_delta_second_minus_first": {
+    "success_count": 1,
+    "completion": 0.0008255572381195009,
+    "full": {
+      "mpkpe_world_m": -0.20792608790968248,
+      "mpkpe_xy_aligned_m": -0.008780470813679983,
+      "mpkpe_xy_yaw_aligned_m": -0.00858118452561897,
+      "joint_mae_rad": -0.003268319037175893,
+      "anchor_height_error_m": -0.00692708398311518,
+      "anchor_gravity_z_error": -0.011680361699759029
+    },
+    "prefix": {
+      "mpkpe_world_m": -0.10491588385817563,
+      "mpkpe_xy_aligned_m": -0.00014254464744069273,
+      "mpkpe_xy_yaw_aligned_m": -9.034403613232544e-05,
+      "joint_mae_rad": -5.318175736984676e-06,
+      "anchor_height_error_m": -0.0001548749656573225,
+      "anchor_gravity_z_error": -0.00035988673360340395
+    }
+  },
+  "max_per_motion_abs_difference": {
+    "completion": 0.7889463653689083,
+    "full.mpkpe_world_m": 4.274496172295139,
+    "full.mpkpe_xy_aligned_m": 0.49117393894324146,
+    "full.mpkpe_xy_yaw_aligned_m": 0.46871910571585923,
+    "full.joint_mae_rad": 0.25024600795477836,
+    "full.anchor_height_error_m": 0.42639079533045154,
+    "full.anchor_gravity_z_error": 0.6949070812635639,
+    "prefix.mpkpe_world_m": 1.2879164612714697,
+    "prefix.mpkpe_xy_aligned_m": 0.0244891235396906,
+    "prefix.mpkpe_xy_yaw_aligned_m": 0.02828945956829556,
+    "prefix.joint_mae_rad": 0.06393382835115985,
+    "prefix.anchor_height_error_m": 0.013986853541965829,
+    "prefix.anchor_gravity_z_error": 0.029581388351135558
+  },
+  "changed_success_motions": [
+    "g1/dance1_subject1.csv",
+    "g1/fight1_subject2.csv",
+    "g1/fightAndSports1_subject1.csv",
+    "g1/jumps1_subject2.csv",
+    "g1/walk3_subject1.csv"
+  ],
+  "numerically_identical_metrics": false,
+  "scope": "Complete pipeline reproduction with matching data, model, physics and rollout code; numerical differences are reported separately."
+}

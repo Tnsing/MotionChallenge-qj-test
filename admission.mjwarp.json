@@ -1,0 +1,22 @@
+{
+  "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+  "checkpoint_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "status": "inference_verified",
+  "reason": "Strict observations (relative_ori99, zero position / zero linear velocity), original PyTorch-to-ONNX parity, TensorGraph CPU/GPU parity, and 4096-environment batch checks passed.",
+  "schema": "MotionChallenge/observation-admission-v1",
+  "model": "qj-test",
+  "evidence_sha256": {
+    "validation/native-parity.json": "83020efd21264167d9afd4073ccf42d25436ee97511b423b4e5e2a20ee82a13b",
+    "validation/tensor-observation-parity.json": "a35f3a50b6ff1a6842215490e98e9057c73f0f76870558628c97e33e84e1906f",
+    "validation/full-batch-parity.json": "eacce780e18ebbfbcbb2892aa025f3275d40a7af46905fe783489e9d20c11221",
+    "validation/mjwarp-network-parity.json": "34652ab9ec1078ed3cc4ded1c7c951438246f51054c7f35f88125b5e87b83f20"
+  },
+  "production_source_sha256": {
+    "adapter.py": "495740d8ffe40e0dc0e9279e8db26c61d702bf12977ce4bd14c01f0bd9fb988b",
+    "convert_weights.py": "1480a192c8699d2f4b6eee501f13906da8c17741b0cdf7b5d6056ef287a4ff31",
+    "evaluate.py": "f89bd2cf0333e7f5639431d6976253da3ad6ef8d490340362f4b4630d533d071",
+    "tensor_adapter.py": "6b0882230661a33d86704793a59d33f31b5eb4f9a5c4261a81ca768fa8c6ac50",
+    "validate_tensor.py": "401c332c46ffe4a51872dcc73eb51e66eb46a7762eb4fc646c7afa9e0e43a560"
+  },
+  "dataset_evaluation": "Full-suite LAFAN1-40 MJWarp rollout, independent CPU trace verification and reproduction are recorded separately."
+}

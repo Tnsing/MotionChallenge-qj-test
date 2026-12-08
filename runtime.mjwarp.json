@@ -1,0 +1,53 @@
+{
+  "id": "qj-test-g1-v1",
+  "control_period_s": 0.02,
+  "reference_step_s": 0.02,
+  "reference_steps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "reference_offsets_s": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.14,
+    0.16,
+    0.18,
+    0.2
+  ],
+  "reference_history_s": 0.0,
+  "reference_preview_s": 0.2,
+  "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+  "action_mode": "joint-pd-feedforward",
+  "inference_config": "policy.json",
+  "inference_config_sha256": "840c0209e19866c96d00b6f0f30dfe8917f4823feb970fedd79c94a637801b4e",
+  "weights": "checkpoints/policy.onnx",
+  "weights_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "weights_url": "https://github.com/Tnsing/MotionChallenge-qj-test/releases/download/v1.0.0/policy.onnx",
+  "provenance_status": "Author PyTorch-to-ONNX & TensorGraph parity passed; see validation/native-parity.json",
+  "official": false,
+  "source_repository": "https://github.com/Tnsing/MotionChallenge-qj-test",
+  "observation_contract": {
+    "admission_record": "admission.mjwarp.json",
+    "admission_sha256": "054e2e7f8bdd09b8c486cc879c4bc782b2164dc9e2e4e63b63510a7258dfd882"
+  },
+  "migration_status": "inference_verified",
+  "tensor_entrypoint": "tensor_adapter:TensorQJTest",
+  "tensor_conversion": "convert_weights:prepare",
+  "tensor_outputs": [
+    "action"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_checkpoint_sha256": "bedd535ea6faebdf840ec71838619e873027c0aeb1d8c7ce0cfb275176e19557",
+  "exported_onnx_sha256": "41e015089fbd9b7255de0302b7e26da2bde70d113f2ff721570ea7d769a36a4d",
+  "batch_size": 32,
+  "max_abs_error": 6.67572021484375e-06,
+  "ops": [
+    "Concat",
+    "Div",
+    "Elu",
+    "Gemm",
+    "Mul",
+    "Sub",
+    "Tanh"
+  ],
+  "reference": "Original trackerLab.algorithms.supermimic.networks.Policy (PyTorch FP32) vs exported policy.onnx (onnx.reference.ReferenceEvaluator)"
+}
